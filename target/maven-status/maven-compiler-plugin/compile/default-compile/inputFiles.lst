@@ -1,0 +1,14 @@
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\controller\UserController.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\dto\CreatePhoneRequestDTO.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\dto\CreateUserRequestDTO.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\dto\PhoneResponseDTO.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\dto\UpdatePhoneRequestDTO.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\dto\UserResponseDTO.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\mapper\PhoneMapper.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\mapper\UserMapper.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\model\Phone.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\model\User.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\repository\PhoneRepository.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\repository\UserRepository.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\service\UserService.java
+C:\Users\curse\IdeaProjects\UserPhoneAPI-main\UserPhoneAPI\src\main\java\com\herysson\userphoneapi\UserPhoneApiApplication.java

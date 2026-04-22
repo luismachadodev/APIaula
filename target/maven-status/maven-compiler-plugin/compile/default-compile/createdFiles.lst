@@ -1,0 +1,14 @@
+com\herysson\userphoneapi\repository\UserRepository.class
+com\herysson\userphoneapi\UserPhoneApiApplication.class
+com\herysson\userphoneapi\model\Phone.class
+com\herysson\userphoneapi\mapper\UserMapper.class
+com\herysson\userphoneapi\repository\PhoneRepository.class
+com\herysson\userphoneapi\dto\UpdatePhoneRequestDTO.class
+com\herysson\userphoneapi\dto\UserResponseDTO.class
+com\herysson\userphoneapi\controller\UserController.class
+com\herysson\userphoneapi\dto\CreatePhoneRequestDTO.class
+com\herysson\userphoneapi\mapper\PhoneMapper.class
+com\herysson\userphoneapi\dto\PhoneResponseDTO.class
+com\herysson\userphoneapi\model\User.class
+com\herysson\userphoneapi\dto\CreateUserRequestDTO.class
+com\herysson\userphoneapi\service\UserService.class
